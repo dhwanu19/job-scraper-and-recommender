@@ -1,8 +1,6 @@
 # PACE Bot — Clean Energy Career Chatbot
 
-**By Team F11A-APPLE** · UNSW COMP3900 Capstone Project 2025 T1
-
-![Coverage](./coverage.svg)
+UNSW COMP3900 Capstone Project 2025 T1. Codebase is property of UNSW's School of Engineering.
 
 ---
 
