@@ -1,0 +1,22 @@
+# .coveragerc
+[run]
+branch = True
+source =
+    backend/
+    backend/services
+    backend/routes
+    backend/models
+
+omit =
+    backend/tests/*
+    backend/neo4j_pipeline/*
+    backend/job_scraper/*
+    backend/routes/*
+    backend/models/*
+    backend/services/system_prompt.py
+
+
+[report]
+show_missing = True
+skip_covered = True
+skip_empty = True

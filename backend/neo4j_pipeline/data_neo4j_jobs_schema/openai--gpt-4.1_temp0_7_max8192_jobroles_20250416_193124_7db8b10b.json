@@ -1,0 +1,7915 @@
+[
+  {
+    "jobRole": {
+      "name": "Solar PV Installer",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "PV System Installation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Working at Heights",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Basic Electrical Wiring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "System Troubleshooting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Customer Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Electrical Trades)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Solar Installation)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Solar Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Wind Turbine Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Mechanical Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Climbing Safety",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Fault Diagnosis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Mechanical/Electrical)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (GWO Safety Training)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Wind Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Battery Storage Systems Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Battery System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Engineering",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "System Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Compliance",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Battery Systems)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Storage"
+      },
+      {
+        "name": "Grid Integration"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Efficiency Consultant",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Energy Auditing",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Building Systems Knowledge",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Client Engagement",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science)",
+        "level": "Bachelor's",
+        "field": "Science"
+      },
+      {
+        "name": "Industry Certification (Energy Auditing)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Efficiency"
+      },
+      {
+        "name": "Sustainability Consulting"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Hydrogen Production Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Industrial Plant Operation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Process Monitoring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Basic Troubleshooting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Safety Procedures",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Plant Operations)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Hydrogen Safety)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Hydrogen"
+      },
+      {
+        "name": "Industrial Operations"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Grid Integration Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Power Systems Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Grid Code Compliance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "SCADA Systems",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Power Systems)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Integration"
+      },
+      {
+        "name": "Smart Grids"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Geothermal Project Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Geothermal Systems Knowledge",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budgeting",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Contract Management",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Master's Degree (Engineering Management)",
+        "level": "Master's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Project Management Certification",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Geothermal Energy"
+      },
+      {
+        "name": "Project Management"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Policy Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Policy Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Legislative Knowledge",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Public Policy)",
+        "level": "Bachelor's",
+        "field": "Social Science"
+      },
+      {
+        "name": "Master's Degree (Environmental Policy)",
+        "level": "Master's",
+        "field": "Social Science"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Policy & Regulation"
+      },
+      {
+        "name": "Sustainability"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Business Development Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Strategic Planning",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Sales Negotiation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Relationship Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Financial Acumen",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Renewable Energy Industry Knowledge",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Business/Commerce)",
+        "level": "Bachelor's",
+        "field": "Business"
+      },
+      {
+        "name": "MBA (Sustainability)",
+        "level": "Master's",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Business Development"
+      },
+      {
+        "name": "Renewable Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar Design Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Solar System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "CAD Software",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Engineering",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Documentation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Client Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Solar Design)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Solar Energy"
+      },
+      {
+        "name": "Engineering Design"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Data Analyst",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Statistical Modelling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Programming (Python/R)",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Visualization",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Critical Thinking",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Data Science)",
+        "level": "Bachelor's",
+        "field": "IT"
+      },
+      {
+        "name": "Vocational Certificate (Data Analytics)",
+        "level": "Certificate",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Analytics"
+      },
+      {
+        "name": "Clean Energy Markets"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Project Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Offshore Construction",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Marine Engineering",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Civil/Marine Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Offshore Safety)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Offshore Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Distributed Energy Resources (DER) Programmer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Software Development",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "IoT Systems",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Distributed Systems",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Cybersecurity Awareness",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Computer Science)",
+        "level": "Bachelor's",
+        "field": "IT"
+      },
+      {
+        "name": "Vocational Certificate (Software Development)",
+        "level": "Certificate",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Smart Grids"
+      },
+      {
+        "name": "Information Technology"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Investment Analyst",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Financial Modelling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Market Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Renewable Energy Industry Knowledge",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Finance/Economics)",
+        "level": "Bachelor's",
+        "field": "Business"
+      },
+      {
+        "name": "Industry Certification (Financial Analysis)",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Finance"
+      },
+      {
+        "name": "Clean Energy Markets"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar PV Installer",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "PV System Installation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Wiring and Electrical Connections",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Working at Heights",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Tool Handling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Troubleshooting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Customer Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Trades)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Solar Installation)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Solar Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Wind Turbine Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Turbine Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Mechanical Systems",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Fault Diagnosis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Climbing Safety",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Documentation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Diploma (Electromechanical Engineering)",
+        "level": "Diploma",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Wind Turbine Maintenance)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Wind Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Battery Storage Systems Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Electrical System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Battery Chemistry Knowledge",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "System Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Documentation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Battery Systems)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Storage"
+      },
+      {
+        "name": "Engineering"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Grid Integration Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Power Systems Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Analytics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Grid Codes and Standards",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Simulation Software",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Technical Report Writing",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Postgraduate Certificate (Power Systems)",
+        "level": "Postgraduate",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Smart Grids"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Efficiency Consultant",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Energy Auditing",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Building Systems Knowledge",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Relationship Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulation and Policy Awareness",
+        "type": "Domain",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science)",
+        "level": "Bachelor's",
+        "field": "Science"
+      },
+      {
+        "name": "Industry Certification (Energy Auditing)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Efficiency"
+      },
+      {
+        "name": "Consulting"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Hydrogen Production Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Electrolysis System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Process Engineering",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Management",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Chemical Process Optimization",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Cross-Functional Collaboration",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Chemical Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Postgraduate Certificate (Hydrogen Technologies)",
+        "level": "Postgraduate",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Hydrogen Economy"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Geothermal Plant Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Plant Equipment Operation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Thermodynamics Basics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Procedures",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Routine Maintenance",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Incident Reporting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Attention to Detail",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Power Plant Operation)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Geothermal Operations)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Geothermal Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Policy Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Policy Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Renewable Energy Legislation",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Interpretation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Public Policy)",
+        "level": "Bachelor's",
+        "field": "Social Science"
+      },
+      {
+        "name": "Postgraduate Certificate (Energy Policy)",
+        "level": "Postgraduate",
+        "field": "Social Science"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Policy and Regulation"
+      },
+      {
+        "name": "Sustainability"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Project Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Planning",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budget Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Contract Negotiation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Mandatory"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Project Management)",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Project Management"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Business Development Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Sales Strategy",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Negotiation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Relationship Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Industry Networking",
+        "type": "Domain",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Financial Acumen",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Business)",
+        "level": "Bachelor's",
+        "field": "Business"
+      },
+      {
+        "name": "Industry Certification (Sales Management)",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Business Development"
+      },
+      {
+        "name": "Clean Energy Markets"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Smart Grid Software Developer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Software Development",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "SCADA Systems",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Cybersecurity",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "API Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Agile Methodologies",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Computer Science)",
+        "level": "Bachelor's",
+        "field": "IT"
+      },
+      {
+        "name": "Industry Certification (Software Development)",
+        "level": "Certification",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Smart Grids"
+      },
+      {
+        "name": "IT and Software"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Project Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Offshore Construction",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Structural Engineering",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Marine Safety",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "CAD Software",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Environmental Compliance",
+        "type": "Domain",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Civil Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Offshore Engineering)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Marine Engineering"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Markets Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Market Modeling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Statistical Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Energy Trading Knowledge",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Visualization",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Economics)",
+        "level": "Bachelor's",
+        "field": "Business"
+      },
+      {
+        "name": "Postgraduate Certificate (Energy Markets)",
+        "level": "Postgraduate",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Clean Energy Markets"
+      },
+      {
+        "name": "Finance"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Environmental Compliance Officer (Clean Energy)",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Environmental Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Legal and Regulatory Knowledge",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Field Inspections",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Preparation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Attention to Detail",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Liaison",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science)",
+        "level": "Bachelor's",
+        "field": "Science"
+      },
+      {
+        "name": "Industry Certification (Environmental Compliance)",
+        "level": "Certification",
+        "field": "Science"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Sustainability"
+      },
+      {
+        "name": "Policy and Regulation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Wind Turbine Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Mechanical Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Troubleshooting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Climbing & Rescue Techniques",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Compliance",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Electrical/Mechanical Trades)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Wind Turbine Maintenance)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Wind Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Storage Systems Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Battery System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Power Electronics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "System Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Degree",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Battery Storage)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Storage"
+      },
+      {
+        "name": "Grid Integration"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Hydrogen Production Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Plant Operations",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Process Monitoring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Chemical Handling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Protocols",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Basic Troubleshooting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Technology)",
+        "level": "Certificate",
+        "field": "Science/Engineering"
+      },
+      {
+        "name": "Industry Certification (Hydrogen Safety)",
+        "level": "Certification",
+        "field": "Science/Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Hydrogen Energy"
+      },
+      {
+        "name": "Renewable Fuels"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Efficiency Consultant",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Energy Auditing",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Building Systems Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Presentation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Interpretation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Reporting",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Knowledge",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science)",
+        "level": "Degree",
+        "field": "Science"
+      },
+      {
+        "name": "Industry Certification (Energy Assessment)",
+        "level": "Certification",
+        "field": "Engineering/Science"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Efficiency"
+      },
+      {
+        "name": "Sustainability Consulting"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Grid Integration Specialist",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Grid Operations",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "SCADA Systems",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Renewable Integration",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Power Flow Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Degree",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Grid Operations)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Renewable Energy Integration"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar Design Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Solar PV System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "CAD Software",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Schematics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Site Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Client Liaison",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Degree",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Solar Design)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Solar Energy"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Project Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budgeting & Scheduling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Contract Management",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering/Business)",
+        "level": "Degree",
+        "field": "Engineering/Business"
+      },
+      {
+        "name": "Postgraduate Diploma (Project Management)",
+        "level": "Diploma",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Project Delivery"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Sustainability Analyst",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Sustainability Reporting",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Communication",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science/Business)",
+        "level": "Degree",
+        "field": "Science/Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Corporate Sustainability"
+      },
+      {
+        "name": "Sustainability Consulting"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Policy Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Policy Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Legislative Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Consultation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Interpretation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Public Speaking",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Public Policy/Environmental Studies)",
+        "level": "Degree",
+        "field": "Policy/Science"
+      },
+      {
+        "name": "Postgraduate Certificate (Energy Policy)",
+        "level": "Certificate",
+        "field": "Policy"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Policy & Advocacy"
+      },
+      {
+        "name": "Clean Energy Transition"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Geothermal Drilling Supervisor",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Drilling Operations",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Health & Safety Compliance",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Logistics Coordination",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Site Reporting",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Drilling Operations)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Geothermal Drilling)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Geothermal Energy"
+      },
+      {
+        "name": "Resource Extraction"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Business Development Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Sales Strategy",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Relationship Building",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Negotiation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Industry Knowledge",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Business/Engineering)",
+        "level": "Degree",
+        "field": "Business/Engineering"
+      },
+      {
+        "name": "Postgraduate Diploma (Business Development)",
+        "level": "Diploma",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Business Development"
+      },
+      {
+        "name": "Clean Energy Markets"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Smart Grid Software Developer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Software Development",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "SCADA Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Cybersecurity Awareness",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Agile Methodologies",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Collaboration",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Computer Science/Software Engineering)",
+        "level": "Degree",
+        "field": "IT/Engineering"
+      },
+      {
+        "name": "Industry Certification (Smart Grid Systems)",
+        "level": "Certification",
+        "field": "IT/Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Smart Grids"
+      },
+      {
+        "name": "Energy IT"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar PV Installer",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "PV System Installation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Working at Heights",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Customer Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Trades)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Solar Installation)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Solar Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Farm Environmental Specialist",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Environmental Impact Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Marine Ecology Knowledge",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Reporting",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science/Marine Biology)",
+        "level": "Degree",
+        "field": "Science"
+      },
+      {
+        "name": "Industry Certification (Environmental Assessment)",
+        "level": "Certification",
+        "field": "Science"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Environmental Management"
+      },
+      {
+        "name": "Offshore Wind Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Wind Turbine Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Mechanical Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Troubleshooting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Working at Heights",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Compliance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Electrotechnology)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Wind Turbine Maintenance)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Wind Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Efficiency Consultant",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Energy Auditing",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Building Systems Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Communication",
+        "type": "Soft",
+        "importance": "Mandatory"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Energy Auditing)",
+        "level": "Certification",
+        "field": "Energy"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Efficiency"
+      },
+      {
+        "name": "Sustainability Consulting"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Battery Storage Systems Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Battery System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Power Electronics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "System Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Testing and Commissioning",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Technical Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Battery Systems)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Energy Storage"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Project Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Planning",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budget Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Negotiation",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Project Management)",
+        "level": "Bachelor",
+        "field": "Management"
+      },
+      {
+        "name": "Master's Degree (Renewable Energy)",
+        "level": "Master",
+        "field": "Energy"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Project Development"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Hydrogen Production Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Plant Operation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Instrumentation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Process Monitoring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Procedures",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Troubleshooting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Plant Operations)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Hydrogen Safety)",
+        "level": "Certification",
+        "field": "Energy"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Hydrogen"
+      },
+      {
+        "name": "Clean Fuels"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Grid Integration Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Grid Modeling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "SCADA Systems",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Power Systems Engineering",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Technical Reporting",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Master's Degree (Power Systems)",
+        "level": "Master",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Renewable Energy Integration"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Geothermal Drilling Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Drilling Operations",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Geological Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Well Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Health and Safety",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Reporting",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Geological Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Drilling Operations)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Geothermal Energy"
+      },
+      {
+        "name": "Resource Exploration"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Financial Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Financial Modeling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Valuation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Excel Proficiency",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Finance)",
+        "level": "Bachelor",
+        "field": "Finance"
+      },
+      {
+        "name": "Industry Certification (Financial Analysis)",
+        "level": "Certification",
+        "field": "Finance"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Finance"
+      },
+      {
+        "name": "Renewable Energy Project Development"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Policy Advisor",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Policy Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Knowledge",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Consultation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Public Speaking",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Public Policy)",
+        "level": "Bachelor",
+        "field": "Policy"
+      },
+      {
+        "name": "Master's Degree (Environmental Policy)",
+        "level": "Master",
+        "field": "Policy"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Policy and Advocacy"
+      },
+      {
+        "name": "Clean Energy Regulation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar PV System Designer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "PV System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Engineering Principles",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "CAD Software",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Site Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Technical Documentation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Liaison",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Solar Design)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Solar Energy"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Business Development Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Sales Strategy",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Contract Negotiation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Relationship Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Networking",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Business)",
+        "level": "Bachelor",
+        "field": "Business"
+      },
+      {
+        "name": "Industry Certification (Renewable Energy Sales)",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Business Development"
+      },
+      {
+        "name": "Renewable Energy Markets"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Data Scientist",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Data Analytics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Machine Learning",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Programming (Python/R)",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Energy Systems Knowledge",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Visualization",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Collaboration",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Data Science)",
+        "level": "Bachelor",
+        "field": "IT"
+      },
+      {
+        "name": "Master's Degree (Energy Informatics)",
+        "level": "Master",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Analytics"
+      },
+      {
+        "name": "Grid Modernization"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Farm Operations Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Operations Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budget Oversight",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Maintenance Scheduling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Health and Safety Compliance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Crisis Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Wind Farm Operations)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Renewable Energy Operations"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Electric Vehicle Charging Infrastructure Planner",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Infrastructure Planning",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "GIS Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Knowledge",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Technical Reporting",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Urban Planning)",
+        "level": "Bachelor",
+        "field": "Urban Planning"
+      },
+      {
+        "name": "Industry Certification (EV Infrastructure)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Electric Mobility"
+      },
+      {
+        "name": "Grid Modernization"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Wind Turbine Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Mechanical Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Troubleshooting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Climbing and Rescue Procedures",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Compliance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Electro-Mechanical Trades)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Wind Turbine Maintenance)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Wind Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Battery Storage Systems Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Battery System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Power Electronics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "System Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Battery Systems)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Integration"
+      },
+      {
+        "name": "Energy Storage"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Efficiency Consultant",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Energy Auditing",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Building Systems Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Advisory",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Knowledge",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science)",
+        "level": "Bachelor's",
+        "field": "Science"
+      },
+      {
+        "name": "Industry Certification (Energy Efficiency)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Efficiency"
+      },
+      {
+        "name": "Consultancy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Project Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Planning",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budget Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Contract Negotiation",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Master's Degree (Project Management)",
+        "level": "Master's",
+        "field": "Management"
+      },
+      {
+        "name": "Industry Certification (PMP)",
+        "level": "Certification",
+        "field": "Management"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Project Delivery"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Hydrogen Production Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Electrolyzer Operation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Process Monitoring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Procedures",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Basic Mechanical Skills",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Technology)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Hydrogen Operations)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Hydrogen"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Grid Integration Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Grid Modeling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Simulation Software",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Liaison",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Grid Integration)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Integration"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Geothermal Drilling Supervisor",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Drilling Operations Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Health and Safety Leadership",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Resource Assessment",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Coordination",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Reporting",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Diploma (Geoscience or Engineering)",
+        "level": "Diploma",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Drilling Operations)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Geothermal Energy"
+      },
+      {
+        "name": "Resource Extraction"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Policy Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Policy Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Consultation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Analysis",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Interpretation",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Public Policy)",
+        "level": "Bachelor's",
+        "field": "Policy"
+      },
+      {
+        "name": "Master's Degree (Environmental Law)",
+        "level": "Master's",
+        "field": "Law"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Policy and Regulation"
+      },
+      {
+        "name": "Sustainability"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar Sales Specialist",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Product Knowledge",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Customer Relationship Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Lead Generation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Negotiation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Market Awareness",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Diploma (Business Development)",
+        "level": "Diploma",
+        "field": "Business"
+      },
+      {
+        "name": "Industry Certification (Solar Sales)",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Sales and Marketing"
+      },
+      {
+        "name": "Solar Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Farm Site Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Site Operations Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Marine Safety",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Logistics Coordination",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Incident Response",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Marine Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Offshore Safety)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Project Delivery"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Data Scientist",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Data Analytics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Machine Learning",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Programming (Python/R)",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Energy Systems Modeling",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Visualization",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Data Science)",
+        "level": "Bachelor's",
+        "field": "IT"
+      },
+      {
+        "name": "Master's Degree (Energy Systems)",
+        "level": "Master's",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "IT and Data"
+      },
+      {
+        "name": "Energy Markets"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Grid Modernization Software Developer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Software Development",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "SCADA Systems",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Cybersecurity",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Agile Methodologies",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Computer Science)",
+        "level": "Bachelor's",
+        "field": "IT"
+      },
+      {
+        "name": "Industry Certification (SCADA Systems)",
+        "level": "Certification",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "IT and Data"
+      },
+      {
+        "name": "Grid Integration"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Sustainability Finance Analyst",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Financial Modeling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Sustainability Reporting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "ESG Analysis",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Attention to Detail",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Finance)",
+        "level": "Bachelor's",
+        "field": "Business"
+      },
+      {
+        "name": "Industry Certification (Sustainability Reporting)",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Finance"
+      },
+      {
+        "name": "Sustainability"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Bioenergy Plant Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Plant Equipment Operation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Troubleshooting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Health and Safety Procedures",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Basic Process Control",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Record Keeping",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Plant Operations)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Bioenergy Operations)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Bioenergy"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Wind Turbine Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Mechanical Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Troubleshooting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Climbing and Safety Procedures",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Basic Computer Literacy",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Electrotechnology)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Wind Turbine Safety)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Wind Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar PV Project Manager",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Planning",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budget Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Project Management)",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Solar Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Storage Systems Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Battery System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Power Electronics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "System Integration",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Technical Documentation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Mandatory"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Master's Degree (Energy Systems)",
+        "level": "Master's",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Storage"
+      },
+      {
+        "name": "Battery Technology"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Policy Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Policy Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Critical Thinking",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Interpretation",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Public Policy)",
+        "level": "Bachelor's",
+        "field": "Policy"
+      },
+      {
+        "name": "Master's Degree (Environmental Policy)",
+        "level": "Master's",
+        "field": "Policy"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Policy and Regulation"
+      },
+      {
+        "name": "Clean Energy Transition"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Grid Integration Specialist",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Grid Modelling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Power Systems Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Renewable Integration",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Programming (Python/Matlab)",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Collaboration",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Technical Reporting",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Power Systems)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Renewable Energy Integration"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Hydrogen Production Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Process Operations",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Protocols",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Equipment Monitoring",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Troubleshooting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Technology)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Hydrogen Safety)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Hydrogen Economy"
+      },
+      {
+        "name": "Clean Fuels Production"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Sustainability Consultant",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Sustainability Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Advisory",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Management",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Environmental Reporting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Collection",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science)",
+        "level": "Bachelor's",
+        "field": "Science"
+      },
+      {
+        "name": "Industry Certification (Sustainability)",
+        "level": "Certification",
+        "field": "Environment"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Sustainability and Environment"
+      },
+      {
+        "name": "Clean Energy Consulting"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Geothermal Drilling Supervisor",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Well Drilling Operations",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Health and Safety Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Resource Planning",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Reporting",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Geoscience)",
+        "level": "Bachelor's",
+        "field": "Science"
+      },
+      {
+        "name": "Vocational Certificate (Drilling Operations)",
+        "level": "Certificate",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Geothermal Energy"
+      },
+      {
+        "name": "Resource Extraction"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Efficiency Auditor",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Energy Auditing",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Building Systems Knowledge",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Collection",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Analytical Thinking",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Report Preparation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Client Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Diploma (Energy Management)",
+        "level": "Diploma",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Energy Auditing)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Efficiency"
+      },
+      {
+        "name": "Sustainability and Environment"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Project Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Offshore Engineering",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Marine Operations",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "CAD Design",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Civil Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Master's Degree (Offshore Engineering)",
+        "level": "Master's",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Wind Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Smart Grid Data Analyst",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Statistics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Python Programming",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Report Generation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Data Science)",
+        "level": "Bachelor's",
+        "field": "IT"
+      },
+      {
+        "name": "Diploma (Information Technology)",
+        "level": "Diploma",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Data Analytics"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Business Development Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Sales Strategy",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Networking",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Negotiation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Financial Acumen",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Business)",
+        "level": "Bachelor's",
+        "field": "Business"
+      },
+      {
+        "name": "Master's Degree (Sustainable Business)",
+        "level": "Master's",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Business Development"
+      },
+      {
+        "name": "Clean Energy Markets"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar PV Installer",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "PV System Installation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Working at Heights",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Wiring",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Tool Handling",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Customer Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Trades)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Solar Installation)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Solar Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Battery Recycling Plant Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Material Handling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Process Monitoring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Compliance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Basic Troubleshooting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Record Keeping",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Technology)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Hazardous Materials Handling)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Battery Technology"
+      },
+      {
+        "name": "Resource Recovery"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Wind Turbine Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Mechanical Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Troubleshooting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Climbing and Safety Procedures",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Documentation",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Electrical/Mechanical)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Wind Energy)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Storage Systems Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Battery System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Engineering",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Simulation Software (e.g., MATLAB/Simulink)",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Safety and Compliance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Battery Storage)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Storage"
+      },
+      {
+        "name": "Grid Modernization"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Hydrogen Production Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Process Monitoring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Chemical Handling Safety",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Equipment Maintenance",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Operations)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Hydrogen Safety)",
+        "level": "Certification",
+        "field": "Process Technology"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Hydrogen Economy"
+      },
+      {
+        "name": "Clean Fuels"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Geothermal Project Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budgeting and Scheduling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Geothermal System Knowledge",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Master's Degree (Engineering or Geoscience)",
+        "level": "Master",
+        "field": "Engineering"
+      },
+      {
+        "name": "Project Management Certification",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Geothermal Energy"
+      },
+      {
+        "name": "Project Delivery"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Policy Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Energy Policy Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Research and Reporting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Written Communication",
+        "type": "Soft",
+        "importance": "Mandatory"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Public Policy or Environmental Studies)",
+        "level": "Bachelor",
+        "field": "Policy"
+      },
+      {
+        "name": "Postgraduate Diploma (Sustainability)",
+        "level": "Postgraduate Diploma",
+        "field": "Policy"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Policy"
+      },
+      {
+        "name": "Sustainability"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar Project Developer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Business Development",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Financing",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Site Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Contract Negotiation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Knowledge",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Business or Engineering)",
+        "level": "Bachelor",
+        "field": "Business"
+      },
+      {
+        "name": "Industry Certification (Solar Project Management)",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Solar Energy"
+      },
+      {
+        "name": "Project Development"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Smart Grid Data Analyst",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Programming (Python/R)",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Database Management",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Power Systems Knowledge",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Communication Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Data Science or Engineering)",
+        "level": "Bachelor",
+        "field": "IT"
+      },
+      {
+        "name": "Industry Certification (Data Analytics)",
+        "level": "Certification",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Data Science"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Efficiency Consultant",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Energy Auditing",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Building Systems Knowledge",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Communication",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Sustainability Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering or Environmental Science)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Energy Auditing)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Efficiency"
+      },
+      {
+        "name": "Sustainability Consulting"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Farm Construction Supervisor",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Construction Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Marine Safety",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Scheduling",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Compliance Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering or Construction Management)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Offshore Safety)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Project Delivery"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Investment Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Financial Modeling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Renewable Project Evaluation",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Finance or Economics)",
+        "level": "Bachelor",
+        "field": "Finance"
+      },
+      {
+        "name": "Industry Certification (Financial Analysis)",
+        "level": "Certification",
+        "field": "Finance"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Clean Energy Finance"
+      },
+      {
+        "name": "Investment Analysis"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Grid Integration Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Power Systems Engineering",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Renewable Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Simulation and Modeling",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Communication Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Technical Report Writing",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Power Systems)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Renewable Energy Integration"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Transition Communications Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Strategic Communications",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Public Relations",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Crisis Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Knowledge of Clean Energy Trends",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Communications or Public Relations)",
+        "level": "Bachelor",
+        "field": "Communications"
+      },
+      {
+        "name": "Postgraduate Diploma (Sustainability Communications)",
+        "level": "Postgraduate Diploma",
+        "field": "Communications"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Corporate Communications"
+      },
+      {
+        "name": "Clean Energy Transition"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Battery Recycling Plant Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Mechanical Operation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Hazardous Material Handling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Quality Assurance",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Safety Protocols",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Operations)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Hazardous Materials)",
+        "level": "Certification",
+        "field": "Process Technology"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Battery Recycling"
+      },
+      {
+        "name": "Circular Economy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar PV Installer",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "PV System Installation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Working at Heights",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Wiring",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Customer Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Trades)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Solar Installation)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Solar Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Wind Turbine Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Mechanical Repair",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Troubleshooting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Climbing Safety",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Preventative Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Electro-Mechanical)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Wind Safety/Operations)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Wind Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Storage Systems Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Battery System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "System Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Power Electronics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Technical Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Battery Systems)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Storage"
+      },
+      {
+        "name": "Grid Integration"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Policy Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Policy Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Knowledge",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Written Communication",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Public Policy)",
+        "level": "Bachelor's",
+        "field": "Policy"
+      },
+      {
+        "name": "Master's Degree (Environmental Policy)",
+        "level": "Master's",
+        "field": "Policy"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Policy and Regulation"
+      },
+      {
+        "name": "Sustainability"
+      },
+      {
+        "name": "Clean Energy Transition"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Hydrogen Production Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Electrolysis Operation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Process Monitoring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Compliance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Control Systems",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Technology)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Hydrogen Safety)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Hydrogen"
+      },
+      {
+        "name": "Renewable Fuels"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Efficiency Consultant",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Energy Auditing",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Building Performance Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Advisory",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Cost-Benefit Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science)",
+        "level": "Bachelor's",
+        "field": "Science"
+      },
+      {
+        "name": "Industry Certification (Energy Auditor)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Efficiency"
+      },
+      {
+        "name": "Sustainability Consulting"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Geothermal Reservoir Engineer",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Reservoir Modeling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Thermodynamics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Interpretation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Field Operations Supervision",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Technical Reporting",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Geoscience)",
+        "level": "Bachelor's",
+        "field": "Science"
+      },
+      {
+        "name": "Master's Degree (Petroleum/Geothermal Engineering)",
+        "level": "Master's",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Geothermal Energy"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Grid Integration Specialist",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Power Systems Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "SCADA Systems",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Renewable Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Power Systems)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Integration"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar Project Developer",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Finance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Site Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Permitting & Regulatory Compliance",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Contract Negotiation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Business or Engineering)",
+        "level": "Bachelor's",
+        "field": "Business"
+      },
+      {
+        "name": "Master's Degree (Renewable Energy Management)",
+        "level": "Master's",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Solar Energy"
+      },
+      {
+        "name": "Project Development"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Investment Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Financial Modeling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Finance or Economics)",
+        "level": "Bachelor's",
+        "field": "Finance"
+      },
+      {
+        "name": "Industry Certification (Financial Analysis)",
+        "level": "Certification",
+        "field": "Finance"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Clean Energy Finance"
+      },
+      {
+        "name": "Investment"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Project Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Marine Operations",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Contract Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budgeting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering or Marine Science)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Project Management)",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Project Management"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Data Scientist",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Machine Learning",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Programming (Python/R)",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Energy Systems Knowledge",
+        "type": "Domain",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Visualization",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Computer Science)",
+        "level": "Bachelor's",
+        "field": "IT"
+      },
+      {
+        "name": "Master's Degree (Data Science)",
+        "level": "Master's",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "IT and Digital"
+      },
+      {
+        "name": "Clean Energy Analytics"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Markets Analyst",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Market Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Interpretation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Understanding of Regulatory Environments",
+        "type": "Domain",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Numeracy",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Economics or Business)",
+        "level": "Bachelor's",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Markets"
+      },
+      {
+        "name": "Policy and Regulation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Electric Vehicle Charging Infrastructure Planner",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Urban Planning",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Site Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "GIS Mapping",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Urban Planning or Engineering)",
+        "level": "Bachelor's",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (EV Infrastructure)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Electric Mobility"
+      },
+      {
+        "name": "Infrastructure Planning"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Community Energy Engagement Officer",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Community Outreach",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Public Speaking",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Event Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Basic Energy Literacy",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Partnership Building",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Communications or Environmental Studies)",
+        "level": "Bachelor's",
+        "field": "Communications"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Community Engagement"
+      },
+      {
+        "name": "Sustainability"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Wind Turbine Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Mechanical Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Troubleshooting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Climbing Safety",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Teamwork",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Electrotechnology)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Wind Turbine Maintenance)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Grid Integration Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Power Systems Modelling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Grid Code Compliance",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "SCADA Systems",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Postgraduate Certificate (Power Systems)",
+        "level": "Postgraduate Certificate",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Renewable Integration"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Hydrogen Plant Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Process Monitoring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Protocols",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Basic Troubleshooting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Logging",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Collaboration",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Plant Operations)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Hydrogen Safety)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Hydrogen Energy"
+      },
+      {
+        "name": "Renewable Fuels"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Storage Systems Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Battery Systems Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Power Electronics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "System Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Testing and Commissioning",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Analytical Thinking",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Technical Reporting",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Master's Degree (Energy Systems)",
+        "level": "Master",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Battery Storage"
+      },
+      {
+        "name": "Grid Modernization"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Geothermal Exploration Geologist",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Geological Mapping",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Geophysical Data Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Field Surveying",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Sampling Techniques",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Scientific Writing",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Geology)",
+        "level": "Bachelor",
+        "field": "Science"
+      },
+      {
+        "name": "Master's Degree (Geothermal Energy)",
+        "level": "Master",
+        "field": "Science"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Geothermal Energy"
+      },
+      {
+        "name": "Exploration & Resource Assessment"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Policy Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Policy Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Analysis",
+        "type": "Domain-Specific",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Quantitative Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Consultation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Public Policy)",
+        "level": "Bachelor",
+        "field": "Policy"
+      },
+      {
+        "name": "Postgraduate Certificate (Energy Policy)",
+        "level": "Postgraduate Certificate",
+        "field": "Policy"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Policy & Regulation"
+      },
+      {
+        "name": "Clean Energy Advocacy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Efficiency Auditor",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Building Energy Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Report Preparation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Knowledge of Standards",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science)",
+        "level": "Bachelor",
+        "field": "Science"
+      },
+      {
+        "name": "Industry Certification (Energy Auditing)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Efficiency"
+      },
+      {
+        "name": "Building Performance"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar PV System Designer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "PV System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Schematics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Site Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Software Proficiency (e.g. PVsyst)",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Client Liaison",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Solar Design)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Solar Energy"
+      },
+      {
+        "name": "Renewable Energy Design"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Project Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budgeting & Cost Control",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Contract Negotiation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Bachelor",
+        "field": "Engineering"
+      },
+      {
+        "name": "Project Management Certification (e.g. PMP)",
+        "level": "Certification",
+        "field": "Management"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Project Management"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Battery Manufacturing Process Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Production Line Operation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Quality Control",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Equipment Maintenance",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Attention to Detail",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Manufacturing Technology)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Battery Manufacturing)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Battery Storage"
+      },
+      {
+        "name": "Clean Energy Manufacturing"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Business Development Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Sales Strategy",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Relationship Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Negotiation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Financial Modelling",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Presentation Skills",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Business)",
+        "level": "Bachelor",
+        "field": "Business"
+      },
+      {
+        "name": "MBA (Clean Energy)",
+        "level": "Master",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Business Development"
+      },
+      {
+        "name": "Clean Energy Markets"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Financial Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Financial Modelling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Investment Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Market Research",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Finance)",
+        "level": "Bachelor",
+        "field": "Business"
+      },
+      {
+        "name": "Postgraduate Certificate (Renewable Energy Finance)",
+        "level": "Postgraduate Certificate",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Clean Energy Finance"
+      },
+      {
+        "name": "Renewable Project Development"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Smart Grid IT Specialist",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "SCADA System Administration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Cybersecurity",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Network Configuration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Analytics",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Information Technology)",
+        "level": "Bachelor",
+        "field": "IT"
+      },
+      {
+        "name": "Industry Certification (Cybersecurity)",
+        "level": "Certification",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Smart Grid & Digitalization"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Community Energy Engagement Officer",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Community Outreach",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Public Speaking",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Event Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Knowledge of Clean Energy Options",
+        "type": "Domain-Specific",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Cultural Awareness",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Community Services)",
+        "level": "Certificate",
+        "field": "Social Science"
+      },
+      {
+        "name": "Bachelor's Degree (Environmental Studies)",
+        "level": "Bachelor",
+        "field": "Science"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Community Energy"
+      },
+      {
+        "name": "Clean Energy Advocacy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Wind Turbine Technician",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Mechanical Maintenance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Electrical Troubleshooting",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Safety Compliance",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Climbing & Rope Access",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Electrotechnology)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Apprenticeship (Wind Technology)",
+        "level": "Certificate",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Renewable Energy Generation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Storage Systems Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Battery System Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Power Electronics",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "System Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Technical Report Writing",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Degree",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Battery Storage)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Storage"
+      },
+      {
+        "name": "Grid Modernization"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Renewable Energy Policy Analyst",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Policy Analysis",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Research",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Report Writing",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Quantitative Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Public Policy or Environmental Studies)",
+        "level": "Degree",
+        "field": "Policy"
+      },
+      {
+        "name": "Postgraduate Diploma (Energy Policy)",
+        "level": "Diploma",
+        "field": "Policy"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Policy & Advocacy"
+      },
+      {
+        "name": "Clean Energy Regulation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Hydrogen Production Plant Operator",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Process Monitoring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Equipment Operation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Basic Troubleshooting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Safety Protocols",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Team Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Process Plant Operations)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Hydrogen Safety)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Hydrogen Economy"
+      },
+      {
+        "name": "Clean Fuels Production"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Geothermal Project Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Project Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Budgeting & Cost Control",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Geothermal Resource Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Contract Negotiation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Team Leadership",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Stakeholder Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering or Geosciences)",
+        "level": "Degree",
+        "field": "Engineering"
+      },
+      {
+        "name": "Project Management Certification",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Geothermal Energy"
+      },
+      {
+        "name": "Project Delivery"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar Asset Manager",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Asset Management",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Financial Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Performance Monitoring",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Contract Administration",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Reporting",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Business or Engineering)",
+        "level": "Degree",
+        "field": "Business"
+      },
+      {
+        "name": "Industry Certification (Asset Management)",
+        "level": "Certification",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Solar Energy"
+      },
+      {
+        "name": "Asset Management"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Smart Grid Software Developer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Software Development",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "SCADA Systems",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Cybersecurity",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Analytics",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Agile Methodologies",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Problem Solving",
+        "type": "Soft",
+        "importance": "Mandatory"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Computer Science or IT)",
+        "level": "Degree",
+        "field": "IT"
+      },
+      {
+        "name": "Industry Certification (Software Engineering)",
+        "level": "Certification",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Grid Modernization"
+      },
+      {
+        "name": "Energy IT & Digitalization"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Efficiency Consultant",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Energy Auditing",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Building Performance Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Communication",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Knowledge",
+        "type": "Domain",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Report Preparation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering or Environmental Science)",
+        "level": "Degree",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Energy Auditing)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Efficiency"
+      },
+      {
+        "name": "Consulting"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Project Engineer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Offshore Engineering",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Structural Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Project Coordination",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Environmental Compliance",
+        "type": "Domain",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Technical Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Risk Assessment",
+        "type": "Technical",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Engineering)",
+        "level": "Degree",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Offshore Safety)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Wind Energy"
+      },
+      {
+        "name": "Offshore Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Clean Energy Business Development Manager",
+      "level": "Senior"
+    },
+    "requiredSkills": [
+      {
+        "name": "Market Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Sales Strategy",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Client Relationship Management",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Contract Negotiation",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Financial Forecasting",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Industry Networking",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Business or Engineering)",
+        "level": "Degree",
+        "field": "Business"
+      },
+      {
+        "name": "MBA or Postgraduate Diploma (Business Administration)",
+        "level": "Diploma",
+        "field": "Business"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Business Development"
+      },
+      {
+        "name": "Clean Energy Markets"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Energy Data Analyst",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Data Analysis",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Statistical Modelling",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Visualization",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Programming (Python/R)",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Attention to Detail",
+        "type": "Soft",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Data Science or Engineering)",
+        "level": "Degree",
+        "field": "IT"
+      },
+      {
+        "name": "Industry Certification (Data Analytics)",
+        "level": "Certification",
+        "field": "IT"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Energy Analytics"
+      },
+      {
+        "name": "Digital Transformation"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Microgrid Systems Designer",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Microgrid Design",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Distributed Energy Resource Integration",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Load Modelling",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Power System Simulation",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Client Liaison",
+        "type": "Soft",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Documentation",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Electrical Engineering)",
+        "level": "Degree",
+        "field": "Engineering"
+      },
+      {
+        "name": "Industry Certification (Microgrid Design)",
+        "level": "Certification",
+        "field": "Engineering"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Distributed Energy"
+      },
+      {
+        "name": "Grid Modernization"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Solar PV Installer",
+      "level": "Entry-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "PV System Installation",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Working at Heights",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Customer Communication",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Vocational Certificate (Trades)",
+        "level": "Certificate",
+        "field": "Trades"
+      },
+      {
+        "name": "Industry Certification (Solar Installation)",
+        "level": "Certification",
+        "field": "Trades"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Renewable Energy Generation"
+      },
+      {
+        "name": "Solar Energy"
+      }
+    ]
+  },
+  {
+    "jobRole": {
+      "name": "Offshore Wind Environmental Specialist",
+      "level": "Mid-Level"
+    },
+    "requiredSkills": [
+      {
+        "name": "Environmental Impact Assessment",
+        "type": "Technical",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Marine Ecology",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "type": "Domain",
+        "importance": "Mandatory"
+      },
+      {
+        "name": "Data Collection & Analysis",
+        "type": "Technical",
+        "importance": "Desirable"
+      },
+      {
+        "name": "Stakeholder Engagement",
+        "type": "Soft",
+        "importance": "Desirable"
+      }
+    ],
+    "typicalQualificationTypes": [
+      {
+        "name": "Bachelor's Degree (Environmental Science or Marine Biology)",
+        "level": "Degree",
+        "field": "Environmental Science"
+      },
+      {
+        "name": "Industry Certification (Environmental Management)",
+        "level": "Certification",
+        "field": "Environmental Science"
+      }
+    ],
+    "careerAreas": [
+      {
+        "name": "Offshore Energy"
+      },
+      {
+        "name": "Environmental Compliance"
+      }
+    ]
+  }
+]

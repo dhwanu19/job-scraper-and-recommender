@@ -1,0 +1,27 @@
+[MASTER]
+ignore=.venv,job_scraper,neo4j_pipeline
+
+[MESSAGES CONTROL]
+disable=
+    missing-module-docstring,
+    missing-class-docstring,
+    missing-function-docstring,
+    trailing-whitespace,
+    too-few-public-methods,
+    no-else-return,
+    logging-fstring-interpolation,
+    wrong-import-order,
+    line-too-long,
+    unused-variable,
+    unused-import,
+    broad-exception-caught,
+    invalid-name,
+    too-many-branches,
+    reimported,
+    raise-missing-from
+
+[FORMAT]
+max-line-length=160
+
+[DESIGN]
+max-attributes=15

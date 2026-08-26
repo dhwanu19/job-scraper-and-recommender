@@ -1,6 +1,6 @@
 # PACE Bot — Clean Energy Career Chatbot
 
-UNSW COMP3900 Capstone Project 2025 T1. Codebase is property of UNSW's School of Engineering.
+UNSW COMP3900 Capstone Project 2025 T1 · Developed April 2025
 
 ---
 
@@ -9,9 +9,10 @@ UNSW COMP3900 Capstone Project 2025 T1. Codebase is property of UNSW's School of
 1. [Project Overview](#1-project-overview)
 2. [Key Technical Achievements](#2-key-technical-achievements)
 3. [Tech Stack](#3-tech-stack)
-4. [System Architecture](#4-system-architecture)
-5. [Features](#5-features)
-6. [Backend Deep Dive](#6-backend-deep-dive)
+4. [Repository Structure](#4-repository-structure)
+5. [System Architecture](#5-system-architecture)
+6. [Features](#6-features)
+7. [Backend Deep Dive](#7-backend-deep-dive)
    - [API Routes](#api-routes)
    - [Services Layer](#services-layer)
    - [AI & Chat Pipeline](#ai--chat-pipeline)
@@ -20,14 +21,14 @@ UNSW COMP3900 Capstone Project 2025 T1. Codebase is property of UNSW's School of
    - [Web Scraping (Crawl4AI)](#web-scraping-crawl4ai)
    - [Authentication System](#authentication-system)
    - [Chat Storage (MongoDB)](#chat-storage-mongodb)
-7. [Frontend Deep Dive](#7-frontend-deep-dive)
+8. [Frontend Deep Dive](#8-frontend-deep-dive)
    - [Pages & Routes](#pages--routes)
    - [Component Library](#component-library)
    - [Authentication Flow](#authentication-flow)
-8. [Data Models](#8-data-models)
-9. [Getting Started](#9-getting-started)
-10. [Testing](#10-testing)
-11. [Deployment](#11-deployment)
+9. [Data Models](#9-data-models)
+10. [Getting Started](#10-getting-started)
+11. [Testing](#11-testing)
+12. [Deployment](#12-deployment)
 
 ---
 
@@ -105,11 +106,62 @@ The application was conceived to address the growing need to expand Australia's 
 | Tool | Purpose |
 |---|---|
 | Docker + Docker Compose | Full-stack containerisation |
-| GitHub Actions | CI/CD (lint + test pipeline) |
 
 ---
 
-## 4. System Architecture
+## 4. Repository Structure
+
+```
+.
+├── backend/                        FastAPI application
+│   ├── main.py                     App entry point — CORS, router registration, startup
+│   ├── routes/                     HTTP layer (thin; delegates to services)
+│   │   ├── auth.py                 Register, login, verify, reset, delete account
+│   │   └── chat.py                 Chat send/stream, history, metadata CRUD
+│   ├── services/                   Business logic — the substance of the backend
+│   │   ├── chat.py                 ChatService — orchestrates the 9-step message pipeline
+│   │   ├── llm.py                  LLMService — OpenRouter calls, intent parsing, Qdrant search
+│   │   ├── knowledge_graph.py      Neo4j Cypher queries — skills, roles, gaps, qualifications
+│   │   ├── mongodb.py              Conversation persistence and chat metadata
+│   │   ├── auth_db.py              PostgreSQL user store, JWT issue/verify, email dispatch
+│   │   └── system_prompt.py        Dynamic prompt construction per user segment
+│   ├── models/                     Pydantic + SQLAlchemy schemas
+│   ├── tests/                      pytest suite — one module per service
+│   ├── job_scraper/                Standalone scraping pipeline (run offline, not at request time)
+│   │   ├── scrape_search.py        Stage 1 — collect job links from search pages
+│   │   ├── scrape_jobs.py          Stage 2 — crawl each listing, LLM-extract to schema
+│   │   ├── scrapers/               Crawl4AI wrappers (base, search, details)
+│   │   ├── pipelines/              Qdrant upsert + null-record cleanup
+│   │   └── data/                   Scraped output (job_links.json, job_listings.json)
+│   └── neo4j_pipeline/             Knowledge-graph construction (run once to seed Neo4j)
+│       ├── datagen.py              LLM-generates the clean-energy role/skill dataset
+│       └── to_neo4j.py             Loads that dataset into Neo4j as nodes and relationships
+│
+├── frontend/                       React + Vite client
+│   ├── src/
+│   │   ├── App.jsx                 Route table and top-level layout
+│   │   ├── pages/                  Route-level screens (HomePage, auth/, chat/)
+│   │   ├── components/             Reusable UI — sidebar, modals, job cards, forms
+│   │   ├── services/apiService.js  Single fetch wrapper — attaches JWT to every request
+│   │   └── utils/                  Streaming response reader, form field mappings
+│   └── tests/                      Cypress component and E2E specs
+│
+├── docker-compose.yaml             5-service stack — Postgres, backend, frontend
+└── env-setup.sh                    Generates backend/.env (placeholders — fill in your own)
+```
+
+**Start here.** To follow the interesting path through the system, read in this order:
+
+1. `backend/routes/chat.py` — where a user message enters the backend
+2. `backend/services/chat.py` — `process_message()`, the 9-step orchestration described in [§7](#7-backend-deep-dive)
+3. `backend/services/llm.py` — intent extraction and the two Qdrant searches
+4. `backend/services/knowledge_graph.py` — the Neo4j enrichment that makes answers pathway-aware
+
+The scraper (`backend/job_scraper/`) and the graph builder (`backend/neo4j_pipeline/`) are **offline pipelines**. They populate Qdrant and Neo4j ahead of time and are not invoked during a chat request.
+
+---
+
+## 5. System Architecture
 
 ```
 ┌────────────────────────────────────────────────────────────┐
@@ -163,7 +215,7 @@ The application was conceived to address the growing need to expand Australia's 
 
 ---
 
-## 5. Features
+## 6. Features
 
 ### Core Functionality
 - 💬 **Conversational job search** — natural language queries like "I'm a solar technician in Sydney looking for senior roles"
@@ -188,7 +240,9 @@ The application was conceived to address the growing need to expand Australia's 
 
 ---
 
-## 6. Backend Deep Dive
+## 7. Backend Deep Dive
+
+> File paths in this section are relative to `backend/`.
 
 ### API Routes
 
@@ -375,7 +429,7 @@ User context (name, role type, field of study, location) is stored alongside eac
 
 ---
 
-## 7. Frontend Deep Dive
+## 8. Frontend Deep Dive
 
 ### Pages & Routes
 
@@ -396,28 +450,44 @@ Protected routes are guarded by the `ProtectedRoute` wrapper component, which ch
 
 ### Component Library
 
+> Paths are relative to `frontend/src/`. Note that the chat surface lives under
+> `pages/chat/` rather than `components/` — those files are route-scoped, not shared.
+
 #### Layout
-- **`SideBar`** — lists all user conversations; supports rename, edit context, and delete per conversation
-- **`ChatHeader`** — shows current conversation info with a settings icon
-- **`SettingsPopup`** — modal for account settings, delete account, and delete all chats
+
+| Component | File | Purpose |
+|---|---|---|
+| `SideBar` | `components/SideBar.jsx` | Lists all user conversations; rename, edit context, delete per conversation |
+| `ChatHeader` | `pages/chat/ChatHeader.jsx` | Current conversation info with a settings icon |
+| `SettingsPopup` | `components/SettingsPopup.jsx` | Modal for account settings, delete account, delete all chats |
+| `ProtectedRoute` | `components/ProtectedRoute.jsx` | Route guard — checks JWT, redirects to `/login` |
 
 #### Chat
-- **`InitialChatForm`** — multi-step wizard to capture user context (name → user type → field/role → location)
-- **`ChatInput`** — text area with send button; handles streaming and loading states
-- **`ChatMessage`** — renders a single message with full Markdown support
-- **`MarkdownCode`** — syntax-highlighted code block renderer (inside markdown)
-- **`JobCard`** — card component for a recommended job (title, company, salary, skills, seniority, posted date, link)
+
+| Component | File | Purpose |
+|---|---|---|
+| `InitialChatForm` | `components/InitialChatForm.jsx` | Multi-step wizard capturing user context (name → user type → field/role → location) |
+| `ChatInput` | `pages/chat/ChatInput.jsx` | Text area with send button; handles streaming and loading states |
+| `ChatMessage` | `pages/chat/ChatMessage.jsx` | Renders a single message with full Markdown support |
+| `MarkdownCode` | `pages/chat/MarkdownCode.jsx` | Syntax-highlighted code block renderer (inside markdown) |
+| `JobCard` | `components/JobCard.jsx` | Recommended job card (title, company, salary, skills, seniority, posted date, link) |
 
 #### Modals
-- **`DeleteChatModal`** — confirms single conversation deletion
-- **`DeleteAllChatsModal`** — confirms clearing all conversations
-- **`DeleteAccountModal`** — requires password re-entry to confirm account deletion
-- **`EditChatForm`** — edit user context for an existing conversation
-- **`ErrorModal`** — displays error messages in a consistent format
+
+| Component | File | Purpose |
+|---|---|---|
+| `DeleteChatModal` | `components/DeleteChatModal.jsx` | Confirms single conversation deletion |
+| `DeleteAllChatsModal` | `components/DeleteAllChatsModal.jsx` | Confirms clearing all conversations |
+| `DeleteAccountModal` | `components/DeleteAccountModal.jsx` | Requires password re-entry to confirm account deletion |
+| `EditChatForm` | `components/EditChatForm.jsx` | Edit user context for an existing conversation |
+| `ErrorModal` | `components/ErrorModal.jsx` | Displays error messages in a consistent format |
 
 #### Helpers
-- **`TypingText`** — typewriter animation for the home page heading
-- **`HomeAnimation`** — animated welcome text sequence
+
+| Component | File | Purpose |
+|---|---|---|
+| `TypingText` | `components/TypingText.jsx` | Typewriter animation for the home page heading |
+| `HomeAnimation` | `components/HomeAnimation.jsx` | Animated welcome text sequence |
 
 ---
 
@@ -434,7 +504,7 @@ Register → (email sent) → Verify Email → Login → JWT stored in localStor
 
 ---
 
-## 8. Data Models
+## 9. Data Models
 
 ### User (PostgreSQL)
 
@@ -474,15 +544,15 @@ Message:
 
 ---
 
-## 9. Getting Started
+## 10. Getting Started
 
 ### Prerequisites
 - Docker Desktop (or Docker + Docker Compose CLI)
 
 ### Clone the Repository
 ```bash
-git clone git@github.com:unsw-cse-comp99-3900/capstone-project-2025-t1-25t1-3900-f11a-apple.git
-cd capstone-project-2025-t1-25t1-3900-f11a-apple
+git clone https://github.com/dhwanu19/job-scraper-and-recommender.git
+cd job-scraper-and-recommender
 ```
 
 ### Configure Environment Variables
@@ -519,7 +589,7 @@ This starts five services: PostgreSQL, MongoDB, the FastAPI backend, the React f
 
 ---
 
-## 10. Testing
+## 11. Testing
 
 ### Backend Tests
 
@@ -554,7 +624,7 @@ npm run cy:run
 
 ---
 
-## 11. Deployment
+## 12. Deployment
 
 The application ships as a multi-container Docker Compose stack:
 

@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Coverage / test artefacts
+.coverage
+htmlcov/
+.nyc_output/
+frontend/cypress/videos/
+frontend/cypress/screenshots/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Build output
+dist/
+build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local staging / scratch folders — never part of the repo
+_to_delete/
+push-ready/
+push-ready-final/
+pace-bot-push/
+github-push/
