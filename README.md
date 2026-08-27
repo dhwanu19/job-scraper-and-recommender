@@ -1,6 +1,6 @@
 # PACE Bot — Clean Energy Career Chatbot
 
-UNSW COMP3900 Capstone Project 2025 T1 · Developed April 2025
+UNSW COMP3900 Capstone Project 2025 T1 · Developed **April 2025**
 
 ---
 
